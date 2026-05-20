@@ -1,0 +1,65 @@
+# ── Virtual Environment ──────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── PyInstaller ───────────────────────────────────────────────
+*.spec
+dist/
+build/
+
+# ── Dati utente (generati a runtime) ─────────────────────────
+data/maps/
+data/fog_states/
+data/app.db
+data/app.db-shm
+data/app.db-wal
+
+# ── Configurazione locale ─────────────────────────────────────
+config.toml
+config.local.toml
+*.local.*
+
+# ── OS ───────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── Editor / IDE ──────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test / Coverage ───────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
